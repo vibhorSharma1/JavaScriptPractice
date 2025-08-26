@@ -1,0 +1,65 @@
+.container{
+    max-width: 600px;
+    margin-left:20%;
+    margin-top: 60px;
+    background:gray;
+    padding: 10px;
+    border-radius: 40px;
+}
+.heading{
+    font-size: 20px;
+    padding: 15px;
+}
+.input{
+    display: flex;
+    
+    flex-direction: column;
+}
+.input h4{
+    font-size: 20px;
+}
+.hight{
+    display:flex;
+    gap: 10px;
+    margin-left: 30px;
+}
+.hight input{
+    width: 200px;
+    height: 30px;
+    margin-top: 20px;
+}
+.weight{
+    display:flex;
+    gap: 10px;
+    margin-left: 30px;
+}
+.weight input{
+    width: 200px;
+    height: 30px;
+    margin-top: 20px;
+}
+.weight-guid{
+    margin-left: 80px;
+}
+.weight-guid h4{
+    margin-left: 60px;
+    font-size: 20px;
+}
+.weight-guid ul{
+    list-style-type: none;
+    font-size: 20px;
+}
+.button{
+    margin-left: 35%;
+}
+button{
+    padding: 15px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s ease-in-out;
+}
+button::hover{
+    transition: 0.3s ease-in-out;
+}
